@@ -1,0 +1,2 @@
+This is my file to be read for my Textual Analysis App. The program will determine a few calculations from this text. This text needs a few sentences in it. And a few more sentences in it. This is just so that I can test my program while I work on it. This file needs some longer words such as ubiquitous and ostensibly.
+Can you read this line also?
